@@ -1,0 +1,11 @@
+# requirements_mac.txt
+
+torch
+torchvision
+torchaudio
+
+numpy<2
+opencv-python==4.10.*
+
+ultralytics
+matplotlib

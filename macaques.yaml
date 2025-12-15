@@ -1,0 +1,15 @@
+# macaques.yaml
+train:
+  - MacaqueImagePairs/0_100/images
+  - MacaqueImagePairs/1_100/images
+  - MacaqueImagePairs/2_100/images
+  - MacaqueImagePairs/3_100/images
+  - MacaqueImagePairs/4_100/images
+  - MacaqueImagePairs/5_100/images
+  - MacaqueImagePairs/6_100/images
+  - MacaqueImagePairs/7_100/images
+  - MacaqueImagePairs/8_100/images
+val:
+  - MacaqueImagePairs/9_100/images
+names:
+  0: 0

@@ -1,0 +1,48 @@
+{
+  "timestamp": "2025-12-15T16:24:50.215714",
+  "val_folder_index": 9,
+  "train_folders": [
+    "0_100",
+    "1_100",
+    "2_100",
+    "3_100",
+    "4_100",
+    "5_100",
+    "6_100",
+    "7_100",
+    "8_100"
+  ],
+  "val_folder": "9_100",
+  "model_used": "yolo11n.pt",
+  "device": "0",
+  "epochs": 5,
+  "imgsz": 320,
+  "batch": 8,
+  "label_stats_train": {
+    "files_scanned": 300.0,
+    "xc_min": 0.056533,
+    "xc_max": 0.968885,
+    "yc_min": 0.021083,
+    "yc_max": 0.958757,
+    "w_min": 0.017245,
+    "w_max": 0.70603,
+    "h_min": 0.029333,
+    "h_max": 0.8
+  },
+  "label_stats_val": {
+    "files_scanned": 100.0,
+    "xc_min": 0.089196,
+    "xc_max": 0.951036,
+    "yc_min": 0.070056,
+    "yc_max": 0.911299,
+    "w_min": 0.046486,
+    "w_max": 0.574874,
+    "h_min": 0.064407,
+    "h_max": 0.616
+  },
+  "run_name": "val_9_20251215_162024",
+  "trained_weights": {
+    "best": "Training_Results/val_9_20251215_162024/weights/best.pt",
+    "last": "Training_Results/val_9_20251215_162024/weights/last.pt"
+  }
+}
